@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient2"
+    tools:context=".MainActivity2">
+
+    <ImageView
+        android:layout_width="180dp"
+        android:layout_height="186dp"
+        android:id="@+id/logo"
+        android:src="@drawable/bgscrone"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"/>
+    <TextView
+        android:id="@+id/welcometext"
+       android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome Back"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_below="@+id/logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"/>
+
+
+    <Button
+        android:id="@+id/button1"
+        android:layout_width="250dp"
+        android:layout_height="50dp"
+        android:text="Login"
+        android:layout_below="@+id/welcometext"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="#F9B1B1"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp"
+        android:layout_centerInParent="true"/>
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="250dp"
+        android:layout_height="50dp"
+        android:text="Sign Up"
+        android:backgroundTint="#F9B1B1"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp"
+        android:layout_centerInParent="true"
+        android:layout_below="@+id/button1"/>
+    <TextView
+        android:id="@+id/Socialmedia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Login In With Social Media"
+        android:layout_centerInParent="true"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:layout_below="@+id/button2"/>
+    <ImageView
+        android:id="@+id/instalogo"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/google"
+        android:layout_below="@+id/Socialmedia"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="28dp"/>
+
+
+    <ImageView
+        android:id="@+id/twitter"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/twitter"
+        android:layout_below="@+id/Socialmedia"
+        android:layout_centerHorizontal="true"
+
+        android:layout_marginTop="28dp"/>
+
+
+
+
+</RelativeLayout>

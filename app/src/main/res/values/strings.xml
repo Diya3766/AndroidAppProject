@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">AndroidAppProject</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="add_remedy">Add Remedy</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="remedy_categories">
+        <item>Hair Care</item>
+        <item>Skin Care</item>
+        <item>Weight Loss</item>
+        <item>Stomach Issues</item>
+        <item>Infection</item>
+        <item>Diabetes</item>
+        <item>Thyroid</item>
+        <item>Liver</item>
+        <item>Muscles</item>
+        <item>Infertility</item>
+        <item>Heart</item>
+        <item>Oral Care</item>
+        <item>General Wellness</item>
+
+
+    </string-array>
+
+
+</resources>

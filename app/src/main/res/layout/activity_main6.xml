@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintBottom_toBottomOf="parent"
+   android:background="@color/white"
+    tools:context=".MainActivity6">
+
+    <!-- NavHostFragment defined correctly -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host_fragment_activity"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottomNavigation"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph" />
+
+    <!-- Bottom Navigation View -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+<!--  <FrameLayout-->
+<!--       android:id="@+id/fragment_container"-->
+<!--       android:layout_width="0dp"-->
+<!--       android:layout_height="0dp"-->
+<!--       app:layout_constraintTop_toTopOf="parent"-->
+<!--       app:layout_constraintBottom_toTopOf="@+id/bottomNavigation"-->
+<!--       app:layout_constraintStart_toStartOf="parent"-->
+<!--       app:layout_constraintEnd_toEndOf="parent"/>-->
+<!--    <fragment-->
+<!--        android:id="@+id/nav_host_fragment_activity"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+
+<!--       app:layout_constraintLeft_toLeftOf="parent"-->
+<!--        app:layout_constraintRight_toRightOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:navGraph="@navigation/nav_graph"-->
+<!--        />-->
+
+<!--    <androidx.navigation.fragment.NavHostFragment-->
+<!--        android:id="@+id/nav_host_fragment_activity"-->
+<!--        android:name="androidx.navigation.fragment.NavHostFragment"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="match_parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintBottom_toTopOf="@+id/bottomNavigation"-->
+<!--        app:defaultNavHost="true"-->
+<!--        app:navGraph="@navigation/nav_graph" />-->
+
+<!--    <com.google.android.material.bottomnavigation.BottomNavigationView-->
+<!--        android:id="@+id/bottomNavigation"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@color/white"-->
+<!--        app:menu="@menu/bottom_nav_menu"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        />-->
+<!--    <androidx.cardview.widget.CardView-->
+<!--        android:id="@+id/card1"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:backgroundTint="#CCFFCC"-->
+<!--        app:cardCornerRadius="12dp"-->
+<!--        app:cardElevation="6dp"-->
+<!--       app:layout_constraintTop_toBottomOf="@id/topGuideline"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintEnd_toStartOf="@+id/card2"-->
+<!--        app:layout_constraintWidth_percent="0.48">-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:gravity="center"-->
+<!--            android:padding="12dp">-->
+
+<!--            <ImageView android:layout_width="48dp"-->
+<!--                android:layout_height="48dp"-->
+<!--                android:src="@drawable/herbs"/>-->
+
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:text="Ayurvedic Herbs"-->
+<!--                android:textSize="17sp"-->
+<!--                android:textStyle="bold"/>-->
+
+
+<!--        </LinearLayout>-->
+<!--    </androidx.cardview.widget.CardView>-->
+
+<!--    <androidx.cardview.widget.CardView-->
+<!--        android:id="@+id/card2"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:backgroundTint="#CCFFCC"-->
+<!--        app:cardCornerRadius="12dp"-->
+<!--        app:cardElevation="6dp"-->
+<!--        app:layout_constraintTop_toTopOf="@id/card1"-->
+<!--        app:layout_constraintStart_toEndOf="@id/card1"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintWidth_percent="0.48">-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:gravity="center"-->
+<!--            android:padding="12dp">-->
+
+<!--            <ImageView android:layout_width="48dp"-->
+<!--                android:layout_height="48dp"-->
+<!--                android:src="@drawable/herbs"/>-->
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:text="All Disease"-->
+<!--                android:textSize="17sp"-->
+<!--                android:textStyle="bold"/>-->
+
+<!--        </LinearLayout>-->
+<!--    </androidx.cardview.widget.CardView>-->
+
+    <!-- Row 2 -->
+<!--    <androidx.cardview.widget.CardView-->
+<!--        android:id="@+id/card3"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:backgroundTint="#CCFFCC"-->
+<!--        app:cardCornerRadius="12dp"-->
+<!--        app:cardElevation="6dp"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/card1"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintEnd_toStartOf="@+id/card4"-->
+<!--        app:layout_constraintWidth_percent="0.48"-->
+<!--        android:layout_marginTop="16dp">-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:gravity="center"-->
+<!--            android:padding="12dp">-->
+
+<!--                       <ImageView-->
+<!--                           android:layout_width="48dp"-->
+<!--                           android:layout_height="48dp"-->
+<!--                           android:src="@drawable/herbs"/>-->
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:text="Beauty Tips"-->
+<!--                android:textSize="17sp"-->
+<!--                android:textStyle="bold"/>-->
+<!--        </LinearLayout>-->
+<!--    </androidx.cardview.widget.CardView>-->
+
+
+<!--    <androidx.cardview.widget.CardView-->
+<!--        android:id="@+id/card4"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="#CCFFCC"-->
+<!--        app:cardCornerRadius="12dp"-->
+<!--        app:cardElevation="6dp"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/card2"-->
+<!--        app:layout_constraintStart_toEndOf="@id/card3"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        android:layout_marginTop="16dp"-->
+<!--        android:backgroundTint="#CCFFCC"-->
+<!--        app:layout_constraintWidth_percent="0.48">-->
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:gravity="center"-->
+<!--            android:padding="12dp">-->
+
+<!--            <ImageView android:layout_width="48dp"-->
+<!--                android:layout_height="48dp"-->
+<!--                android:src="@drawable/herbs"/>-->
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="match_parent"-->
+<!--                android:text="Infertility"-->
+<!--                android:textSize="17sp"-->
+<!--                android:textStyle="bold"/>-->
+
+<!--        </LinearLayout>-->
+<!--    </androidx.cardview.widget.CardView>-->
+
+<!--    <androidx.cardview.widget.CardView-->
+<!--        android:id="@+id/card5"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="#CCFFCC"-->
+<!--        app:cardCornerRadius="12dp"-->
+<!--        app:cardElevation="6dp"-->
+<!--        android:backgroundTint="#CCFFCC"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/card3"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintEnd_toStartOf="@+id/card6"-->
+<!--        app:layout_constraintWidth_percent="0.48"-->
+<!--        android:layout_marginTop="16dp">-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical"-->
+<!--            android:gravity="center"-->
+<!--            android:padding="12dp">-->
+
+<!--                       <ImageView android:layout_width="48dp"-->
+<!--                           android:layout_height="48dp"-->
+<!--                           android:src="@drawable/herbs"/>-->
+
+<!--                       <TextView-->
+<!--                           android:layout_width="wrap_content"-->
+<!--                           android:layout_height="match_parent"-->
+<!--                           android:text="Infection"-->
+<!--                           android:textSize="17sp"-->
+<!--                           android:textStyle="bold"/>-->
+
+<!--                   </LinearLayout>-->
+<!--               </androidx.cardview.widget.CardView>-->
+
+<!--               <androidx.cardview.widget.CardView-->
+<!--                   android:id="@+id/card6"-->
+<!--                   android:layout_width="0dp"-->
+<!--                   android:layout_height="wrap_content"-->
+<!--                   android:background="#CCFFCC"-->
+<!--                   app:cardCornerRadius="12dp"-->
+<!--                   app:cardElevation="6dp"-->
+<!--                   android:backgroundTint="#CCFFCC"-->
+<!--                   app:layout_constraintTop_toTopOf="@id/card5"-->
+<!--                   app:layout_constraintStart_toEndOf="@id/card5"-->
+<!--                   app:layout_constraintEnd_toEndOf="parent"-->
+<!--                   app:layout_constraintWidth_percent="0.48">-->
+
+<!--                   <LinearLayout-->
+<!--                       android:layout_width="match_parent"-->
+<!--                       android:layout_height="wrap_content"-->
+<!--                       android:orientation="vertical"-->
+<!--                       android:gravity="center"-->
+<!--                       android:padding="12dp">-->
+
+<!--                       <ImageView android:layout_width="48dp" android:layout_height="48dp"-->
+<!--                           android:src="@drawable/herbs"/>-->
+<!--                      <TextView-->
+
+<!--                          android:layout_width="wrap_content"-->
+<!--                          android:layout_height="match_parent"-->
+<!--                          android:text="Skin Care"-->
+<!--                          android:textSize="17sp"-->
+<!--                          android:textStyle="bold"/>-->
+
+
+
+<!--                   </LinearLayout>-->
+<!--               </androidx.cardview.widget.CardView>-->
+
+
+
+<!--               <androidx.cardview.widget.CardView-->
+<!--                   android:id="@+id/card7"-->
+<!--                   android:layout_width="0dp"-->
+<!--                   android:layout_height="wrap_content"-->
+<!--                   android:background="#CCFFCC"-->
+<!--                   app:cardCornerRadius="12dp"-->
+<!--                   app:cardElevation="6dp"-->
+<!--                   app:layout_constraintTop_toBottomOf="@id/card5"-->
+<!--                   android:backgroundTint="#CCFFCC"-->
+<!--                   app:layout_constraintStart_toStartOf="parent"-->
+<!--                   app:layout_constraintEnd_toStartOf="@+id/card6"-->
+<!--                   app:layout_constraintWidth_percent="0.48"-->
+<!--                   android:layout_marginTop="16dp">-->
+
+<!--                   <LinearLayout-->
+<!--                       android:layout_width="match_parent"-->
+<!--                       android:layout_height="wrap_content"-->
+<!--                       android:orientation="vertical"-->
+<!--                       android:gravity="center"-->
+<!--                       android:padding="12dp">-->
+
+<!--                       <ImageView-->
+<!--                           android:layout_width="48dp"-->
+<!--                           android:layout_height="48dp"-->
+<!--                           android:src="@drawable/herbs"/>-->
+
+<!--                       <TextView-->
+<!--                           android:layout_width="wrap_content"-->
+<!--                           android:layout_height="match_parent"-->
+<!--                           android:text="Vitamins Problem"-->
+<!--                           android:textSize="17sp"-->
+<!--                           android:textStyle="bold"/>-->
+
+<!--                   </LinearLayout>-->
+<!--               </androidx.cardview.widget.CardView>-->
+
+<!--               <androidx.cardview.widget.CardView-->
+<!--                   android:id="@+id/card8"-->
+<!--                   android:layout_width="0dp"-->
+<!--                   android:layout_height="wrap_content"-->
+<!--                   android:background="#CCFFCC"-->
+<!--                   app:cardCornerRadius="12dp"-->
+<!--                   app:cardElevation="6dp"-->
+<!--                   app:layout_constraintTop_toBottomOf="@id/card6"-->
+<!--                   app:layout_constraintStart_toEndOf="@id/card7"-->
+<!--                   app:layout_constraintEnd_toEndOf="parent"-->
+<!--                   android:layout_marginTop="16dp"-->
+<!--                   android:backgroundTint="#CCFFCC"-->
+<!--                   app:layout_constraintWidth_percent="0.48">-->
+
+<!--                   <LinearLayout-->
+<!--                       android:layout_width="match_parent"-->
+<!--                       android:layout_height="wrap_content"-->
+<!--                       android:orientation="vertical"-->
+<!--                       android:gravity="center"-->
+<!--                       android:padding="12dp">-->
+
+<!--                       <ImageView android:layout_width="48dp"-->
+<!--                           android:layout_height="48dp"-->
+<!--                           android:src="@drawable/herbs"-->
+<!--                          />-->
+
+<!--                       <TextView-->
+<!--                           android:layout_width="wrap_content"-->
+<!--                           android:layout_height="match_parent"-->
+<!--                           android:text="Weight Loss"-->
+<!--                           android:textSize="17sp"-->
+<!--                           android:textStyle="bold"/>-->
+
+<!--                   </LinearLayout>-->
+<!--               </androidx.cardview.widget.CardView>-->
+
+
+<!--               <androidx.cardview.widget.CardView-->
+<!--                   android:id="@+id/card9"-->
+<!--                   android:layout_width="0dp"-->
+<!--                   android:layout_height="wrap_content"-->
+<!--                   android:background="#CCFFCC"-->
+<!--                   app:cardCornerRadius="12dp"-->
+<!--                   app:cardElevation="6dp"-->
+<!--                   app:layout_constraintTop_toBottomOf="@id/card7"-->
+<!--                   app:layout_constraintStart_toStartOf="parent"-->
+<!--                   app:layout_constraintEnd_toStartOf="@+id/card6"-->
+<!--                   app:layout_constraintEnd_toEndOf="parent"-->
+<!--                   android:layout_marginTop="16dp"-->
+<!--                   android:backgroundTint="#CCFFCC"-->
+<!--                   app:layout_constraintWidth_percent="0.48">-->
+
+<!--                   <LinearLayout-->
+<!--                       android:layout_width="match_parent"-->
+<!--                       android:layout_height="wrap_content"-->
+<!--                       android:orientation="vertical"-->
+<!--                       android:gravity="center"-->
+<!--                       android:padding="12dp">-->
+
+<!--                       <ImageView android:layout_width="48dp"-->
+<!--                           android:layout_height="48dp"-->
+<!--                           android:src="@drawable/herbs"/>-->
+
+<!--                       <TextView-->
+<!--                           android:layout_width="wrap_content"-->
+<!--                           android:layout_height="match_parent"-->
+<!--                           android:text="Weight Loss"-->
+<!--                           android:textSize="17sp"-->
+<!--                           android:textStyle="bold"/>-->
+
+<!--                   </LinearLayout>-->
+<!--               </androidx.cardview.widget.CardView>-->
+
+
+<!--               <androidx.cardview.widget.CardView-->
+
+
+<!--                   android:id="@+id/card10"-->
+<!--                   android:layout_width="0dp"-->
+<!--                   android:layout_height="wrap_content"-->
+<!--                   android:background="#CCFFCC"-->
+<!--                   app:cardCornerRadius="12dp"-->
+<!--                   app:cardElevation="6dp"-->
+<!--                   app:layout_constraintTop_toBottomOf="@id/card8"-->
+<!--                   app:layout_constraintStart_toEndOf="@id/card7"-->
+<!--                   app:layout_constraintEnd_toEndOf="parent"-->
+<!--                   android:layout_marginTop="16dp"-->
+<!--                   android:backgroundTint="#CCFFCC"-->
+<!--                   app:layout_constraintWidth_percent="0.48">-->
+
+<!--                   <LinearLayout-->
+<!--                       android:layout_width="match_parent"-->
+<!--                       android:layout_height="wrap_content"-->
+<!--                       android:orientation="vertical"-->
+<!--                       android:gravity="center"-->
+<!--                       android:padding="12dp">-->
+
+<!--                       <ImageView android:layout_width="48dp"-->
+<!--                           android:layout_height="48dp"-->
+<!--                           android:src="@drawable/herbs"-->
+<!--                           />-->
+
+<!--                       <TextView-->
+<!--                           android:layout_width="wrap_content"-->
+<!--                           android:layout_height="match_parent"-->
+<!--                           android:text="Pain Disease"-->
+<!--                           android:textSize="17sp"-->
+<!--                           android:textStyle="bold"/>-->
+
+<!--                   </LinearLayout>-->
+<!--               </androidx.cardview.widget.CardView>-->
+
+<!--           </androidx.constraintlayout.widget.ConstraintLayout>-->
+

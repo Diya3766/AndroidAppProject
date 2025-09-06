@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/signupscr">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign Up"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#8169A6"
+            android:layout_marginTop="50dp"
+            android:layout_marginBottom="47dp" />
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="345dp"
+            android:layout_height="wrap_content"
+            card_view:cardCornerRadius="30dp"
+            android:elevation="4dp"
+            android:background="#FF5E81"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/usernameEditText"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="  Username"
+                android:drawableStart="@drawable/usericon"
+                android:background="@android:color/transparent"
+                android:paddingStart="16dp"
+                android:textColorHint="#888"
+                android:textColor="#000" />
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="345dp"
+            android:layout_height="wrap_content"
+            card_view:cardCornerRadius="30dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/passwordET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="  Password"
+                android:inputType="textPassword"
+                android:drawableStart="@drawable/passicon"
+                android:background="@android:color/transparent"
+                android:paddingStart="16dp"
+                android:textColorHint="#888"
+                android:textColor="#000" />
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="345dp"
+            android:layout_height="wrap_content"
+            card_view:cardCornerRadius="30dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/phoneEditText"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint=" Enter your number"
+                android:inputType="phone"
+                android:drawableStart="@drawable/phone"
+                android:background="@android:color/transparent"
+                android:paddingStart="16dp"
+                android:textColorHint="#888"
+                android:textColor="#000" />
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="345dp"
+            android:layout_height="wrap_content"
+            card_view:cardCornerRadius="30dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="24dp">
+
+            <EditText
+                android:id="@+id/emailET"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="  Enter your email"
+                android:inputType="textEmailAddress"
+                android:drawableStart="@drawable/mailicon"
+                android:background="@android:color/transparent"
+                android:paddingStart="16dp"
+                android:textColorHint="#888"
+                android:textColor="#000" />
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/Donebtn"
+            android:layout_width="250dp"
+            android:layout_height="50dp"
+            android:text="Done"
+            android:backgroundTint="#E0889F"
+            android:textColor="#5524AB"
+            android:textSize="19sp"
+            android:layout_marginBottom="8dp" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Or"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Try Sign up With Other Ways"
+            android:textSize="14sp"
+            android:textStyle="normal"
+            android:textColor="@color/white"
+            android:layout_marginBottom="30dp" />
+
+
+        <ImageView
+            android:id="@+id/insta"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginBottom="3dp"
+            android:src="@drawable/google" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="20dp">
+
+        </LinearLayout>
+
+        <!-- Bottom Image
+        <ImageView
+            android:layout_width="300dp"
+            android:layout_height="wrap_content"
+            android:src="@drawable/girl_telescope"
+            android:scaleType="fitCenter" />
+        -->
+
+    </LinearLayout>
+</ScrollView>

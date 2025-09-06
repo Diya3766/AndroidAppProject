@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:layout_gravity="center"
+    android:elevation="6dp"
+    android:radius="12dp">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/remedyImage"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/remedyName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Remedy Name"
+            android:gravity="center"
+            android:textSize="16sp"
+            android:paddingTop="8dp" />
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

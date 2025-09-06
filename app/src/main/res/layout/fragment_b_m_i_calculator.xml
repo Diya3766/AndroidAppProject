@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/bmicalculator"
+ android:background="@drawable/downloadnew"
+   android:padding="16dp"
+    tools:context=".BMICalculatorFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="180dp"
+        android:gravity="center_horizontal">
+
+        <!-- Greeting -->
+        <TextView
+            android:id="@+id/tvGreeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hi There!"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Gender selection -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:id="@+id/ivMale"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/man"
+                android:background="@drawable/gender_selector_bg"
+                android:padding="10dp"
+                android:layout_marginEnd="20dp" />
+
+            <ImageView
+                android:id="@+id/ivFemale"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/woman"
+                android:background="@drawable/gender_selector_bg"
+                android:padding="10dp" />
+        </LinearLayout>
+
+        <!-- Age -->
+        <EditText
+            android:id="@+id/etAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Age"
+            android:inputType="number"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/edittext_backbmi"
+            android:padding="12dp" />
+
+        <!-- Weight -->
+        <EditText
+            android:id="@+id/etWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Weight (kg)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/edittext_backbmi"
+            android:padding="12dp" />
+
+        <!-- Height -->
+        <EditText
+            android:id="@+id/etHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Height (cm)"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/edittext_backbmi"
+            android:padding="12dp" />
+
+        <!-- Button -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculate your BMI"
+android:background="@drawable/edittext_backbmi"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/black"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp" />
+    </LinearLayout>
+</LinearLayout>
